@@ -247,60 +247,49 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader title="WHY FOCUSPASS?" />
 
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            {/* Content */}
-            <div className="space-y-10">
-              <div className="bg-white p-8 rounded-3xl shadow-sm border border-secondary/20">
-                <h3 className="text-2xl font-bold font-display text-gray-900 mb-4">Why FocusPass Exists</h3>
-                <p className="text-gray-600 leading-relaxed">
+          <div className="max-w-4xl mx-auto">
+            {/* Content centered */}
+            <div className="space-y-12">
+              <div className="bg-white p-10 rounded-3xl shadow-sm border border-secondary/20">
+                <h3 className="text-3xl font-bold font-display text-gray-900 mb-6">Why FocusPass Exists</h3>
+                <p className="text-gray-600 text-lg leading-relaxed">
                   Screen time apps usually do one of two things: block everything or do nothing. 
                   FocusPass was built to do something better — help kids build healthier habits 
                   while still enjoying the apps they love.
                 </p>
               </div>
 
-              <div>
-                <h4 className="font-bold text-lg mb-6 uppercase tracking-wider text-gray-500">What Makes It Different</h4>
-                <ul className="space-y-4">
-                  {[
-                    "Doesn't just block apps — teaches self-regulation",
-                    "Encourages learning without forcing it",
-                    "Designed to work *with* kids, not against them",
-                    "Scales from younger kids to teens"
-                  ].map((item, i) => (
-                    <li key={i} className="flex items-center gap-3">
-                      <div className="w-6 h-6 rounded-full bg-green-500 flex items-center justify-center flex-shrink-0">
-                        <span className="text-white text-xs">✓</span>
-                      </div>
-                      <span className="text-gray-800 font-medium">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <div className="grid md:grid-cols-2 gap-12">
+                <div>
+                  <h4 className="font-bold text-lg mb-6 uppercase tracking-wider text-gray-500">What Makes It Different</h4>
+                  <ul className="space-y-4">
+                    {[
+                      "Doesn't just block apps — teaches self-regulation",
+                      "Encourages learning without forcing it",
+                      "Designed to work *with* kids, not against them",
+                      "Scales from younger kids to teens"
+                    ].map((item, i) => (
+                      <li key={i} className="flex items-center gap-3">
+                        <div className="w-6 h-6 rounded-full bg-green-500 flex items-center justify-center flex-shrink-0">
+                          <span className="text-white text-xs font-bold">✓</span>
+                        </div>
+                        <span className="text-gray-800 font-medium">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
 
-              <div>
-                 <h4 className="font-bold text-lg mb-6 uppercase tracking-wider text-gray-500">Who It's For</h4>
-                 <div className="flex flex-wrap gap-3">
-                   {['Tired Parents', 'Social-Loving Kids', 'Balanced Families'].map((tag, i) => (
-                     <span key={i} className="px-4 py-2 bg-white rounded-lg border border-gray-200 font-bold text-gray-700 shadow-sm">
-                       {tag}
-                     </span>
-                   ))}
-                 </div>
+                <div className="space-y-6">
+                  <h4 className="font-bold text-lg uppercase tracking-wider text-gray-500">Who It's For</h4>
+                  <div className="flex flex-wrap gap-3">
+                    {['Tired Parents', 'Social-Loving Kids', 'Balanced Families'].map((tag, i) => (
+                      <span key={i} className="px-5 py-3 bg-white rounded-xl border border-gray-200 font-bold text-gray-700 shadow-sm text-sm">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               </div>
-            </div>
-
-            {/* Visual */}
-            <div className="relative h-[600px] flex items-center justify-center">
-               <div className="absolute inset-0 bg-white/50 backdrop-blur-sm rounded-full blur-3xl" />
-               <motion.div 
-                 className="relative z-10"
-                 initial={{ opacity: 0, x: 50 }}
-                 whileInView={{ opacity: 1, x: 0 }}
-                 transition={{ duration: 0.8 }}
-               >
-                 <PhoneMockup screenshotUrl={focus2} />
-               </motion.div>
             </div>
           </div>
         </div>
