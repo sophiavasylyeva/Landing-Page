@@ -13,6 +13,7 @@ import focus8 from "@assets/focus8.png";
 import focus1 from "@assets/focus1.png";
 import focus3 from "@assets/focus3.png";
 import focus4 from "@assets/focus4.png";
+import focus9 from "@assets/focus9.png";
 
 // Feature data
 const features = [
@@ -301,7 +302,7 @@ export default function LandingPage() {
           <SectionHeader title="APP GALLERY" subtitle="Take a closer look at the FocusPass experience." />
           
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
-            {[focus3, focus4, focus1, focus7].map((img, i) => (
+            {[focus3, focus4, focus1, focus9].map((img, i) => (
               <motion.div
                 key={i}
                 initial={{ opacity: 0, scale: 0.9 }}
