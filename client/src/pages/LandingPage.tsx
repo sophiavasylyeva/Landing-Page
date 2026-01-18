@@ -300,7 +300,7 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader title="APP GALLERY" subtitle="Take a closer look at the FocusPass experience." />
           
-          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+          <div className="flex flex-wrap justify-center gap-6">
             {[focus3, focus4, focus1, focus9].map((img, i) => (
               <motion.div
                 key={i}
@@ -308,7 +308,7 @@ export default function LandingPage() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="relative aspect-[9/19] rounded-2xl overflow-hidden shadow-lg border border-gray-100"
+                className="relative w-[180px] sm:w-[220px] aspect-[9/19] rounded-2xl overflow-hidden shadow-lg border border-gray-100"
               >
                 <img src={img} alt={`App screenshot ${i + 1}`} className="w-full h-full object-cover" />
               </motion.div>
