@@ -8,11 +8,12 @@ import { Shield, BookOpen, Clock, Brain, Users, ArrowUpRight } from "lucide-reac
 import appLogo from "@assets/logo_1768771315243.png";
 import heroScreenshot from "@assets/focus.png";
 import howItWorksScreenshot from "@assets/focus5.png";
-import focus2 from "@assets/focus2.png";
+import step1Img from "@assets/focus2.png";
+import step2Img from "@assets/focus7.png";
+import step3Img from "@assets/focus8.png";
+import focus1 from "@assets/focus1.png";
 import focus3 from "@assets/focus3.png";
 import focus4 from "@assets/focus4.png";
-import focus5 from "@assets/focus1.png";
-import focus7 from "@assets/focus7.png";
 
 // Feature data
 const features = [
@@ -208,31 +209,40 @@ export default function LandingPage() {
                   step: 1, 
                   title: "PARENTS SET THE RULES", 
                   desc: "Choose allowed apps, daily limits, and what learning categories count.",
-                  icon: <Shield className="w-6 h-6 text-white" />
+                  icon: <Shield className="w-6 h-6 text-white" />,
+                  screenshot: step1Img
                 },
                 { 
                   step: 2, 
                   title: "KIDS COMPLETE LEARNING", 
                   desc: "Short, engaging content based on their interests — space, nature, history, etc.",
-                  icon: <BookOpen className="w-6 h-6 text-white" />
+                  icon: <BookOpen className="w-6 h-6 text-white" />,
+                  screenshot: step2Img
                 },
                 { 
                   step: 3, 
                   title: "SCREEN TIME IS UNLOCKED", 
                   desc: "Social apps become a reward for effort, not a default habit.",
-                  icon: <ArrowUpRight className="w-6 h-6 text-white" />
+                  icon: <ArrowUpRight className="w-6 h-6 text-white" />,
+                  screenshot: step3Img
                 }
               ].map((item, i) => (
-                <div key={i} className="flex gap-6 group">
-                  <div className="flex-shrink-0">
+                <div key={i} className="flex flex-col sm:flex-row gap-6 group">
+                  <div className="flex-shrink-0 flex flex-col items-center">
                     <div className="w-14 h-14 bg-gray-900 rounded-2xl flex items-center justify-center shadow-lg group-hover:bg-primary transition-colors duration-300">
                       {item.icon}
                     </div>
-                    {i !== 2 && <div className="w-0.5 h-16 bg-gray-200 mx-auto mt-4" />}
+                    {i !== 2 && <div className="hidden sm:block w-0.5 h-full bg-gray-200 mt-4" />}
                   </div>
-                  <div className="pt-2">
+                  <div className="pt-2 flex-1">
                     <h3 className="text-xl font-bold font-display text-gray-900 mb-2">{item.title}</h3>
-                    <p className="text-gray-600 text-lg">{item.desc}</p>
+                    <p className="text-gray-600 text-lg mb-4">{item.desc}</p>
+                    <div className="sm:hidden w-full max-w-[280px] mb-8">
+                       <PhoneMockup screenshotUrl={item.screenshot} />
+                    </div>
+                    <div className="hidden sm:block w-full max-w-[280px] transform group-hover:scale-105 transition-transform duration-500">
+                       <PhoneMockup screenshotUrl={item.screenshot} />
+                    </div>
                   </div>
                 </div>
               ))}
@@ -311,7 +321,7 @@ export default function LandingPage() {
           <SectionHeader title="APP GALLERY" subtitle="Take a closer look at the FocusPass experience." />
           
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
-            {[focus3, focus4, focus5, focus7].map((img, i) => (
+            {[focus3, focus4, focus1, focus7].map((img, i) => (
               <motion.div
                 key={i}
                 initial={{ opacity: 0, scale: 0.9 }}
