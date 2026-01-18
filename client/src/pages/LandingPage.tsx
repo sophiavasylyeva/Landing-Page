@@ -8,9 +8,9 @@ import { Shield, BookOpen, Clock, Brain, Users, ArrowUpRight } from "lucide-reac
 import appLogo from "@assets/logo_1768771315243.png";
 import heroScreenshot from "@assets/focus.png";
 import howItWorksScreenshot from "@assets/focus5.png";
-import step1Img from "@assets/focus2.png";
-import step2Img from "@assets/focus7.png";
-import step3Img from "@assets/focus8.png";
+import focus2 from "@assets/focus2.png";
+import focus7 from "@assets/focus7.png";
+import focus8 from "@assets/focus8.png";
 import focus1 from "@assets/focus1.png";
 import focus3 from "@assets/focus3.png";
 import focus4 from "@assets/focus4.png";
@@ -210,21 +210,21 @@ export default function LandingPage() {
                   title: "PARENTS SET THE RULES", 
                   desc: "Choose allowed apps, daily limits, and what learning categories count.",
                   icon: <Shield className="w-6 h-6 text-white" />,
-                  screenshot: step1Img
+                  screenshot: focus2
                 },
                 { 
                   step: 2, 
                   title: "KIDS COMPLETE LEARNING", 
                   desc: "Short, engaging content based on their interests — space, nature, history, etc.",
                   icon: <BookOpen className="w-6 h-6 text-white" />,
-                  screenshot: step2Img
+                  screenshot: focus7
                 },
                 { 
                   step: 3, 
                   title: "SCREEN TIME IS UNLOCKED", 
                   desc: "Social apps become a reward for effort, not a default habit.",
                   icon: <ArrowUpRight className="w-6 h-6 text-white" />,
-                  screenshot: step3Img
+                  screenshot: focus8
                 }
               ].map((item, i) => (
                 <div key={i} className="flex flex-col sm:flex-row gap-6 group">
