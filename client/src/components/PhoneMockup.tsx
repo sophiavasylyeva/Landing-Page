@@ -1,5 +1,7 @@
 import { motion } from "framer-motion";
 
+import appLogo from "@assets/logo_1768771315243.png";
+
 interface PhoneMockupProps {
   screenshotUrl?: string;
 }
@@ -38,8 +40,8 @@ export function PhoneMockup({ screenshotUrl }: PhoneMockupProps) {
 
             {/* App Header */}
             <div className="px-6 py-8 flex flex-col items-center">
-              <div className="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mb-4 text-3xl">
-                🎯
+              <div className="w-16 h-16 overflow-hidden rounded-2xl shadow-sm mb-4">
+                <img src={appLogo} alt="FocusPass Logo" className="w-full h-full object-cover" />
               </div>
               <h3 className="font-display font-bold text-xl text-green-900">FocusPass</h3>
               <p className="text-sm text-green-700 mt-1">Ready to learn?</p>

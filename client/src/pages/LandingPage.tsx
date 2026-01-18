@@ -5,6 +5,7 @@ import { WaitlistForm } from "@/components/WaitlistForm";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Shield, BookOpen, Clock, Brain, Users, ArrowUpRight } from "lucide-react";
 
+import appLogo from "@assets/logo_1768771315243.png";
 import heroScreenshot from "@assets/focus.png";
 import howItWorksScreenshot from "@assets/focus5.png";
 import focus2 from "@assets/focus2.png";
@@ -59,8 +60,8 @@ export default function LandingPage() {
           <div className="flex justify-between items-center h-20">
             {/* Logo */}
             <div className="flex items-center gap-2 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
-              <div className="w-10 h-10 bg-secondary rounded-xl flex items-center justify-center text-xl shadow-inner">
-                🎯
+              <div className="w-10 h-10 overflow-hidden rounded-xl shadow-sm">
+                <img src={appLogo} alt="FocusPass Logo" className="w-full h-full object-cover" />
               </div>
               <span className="font-display font-bold text-2xl tracking-tight text-gray-900">
                 FocusPass
