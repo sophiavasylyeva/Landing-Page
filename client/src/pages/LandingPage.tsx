@@ -5,11 +5,8 @@ import { WaitlistForm } from "@/components/WaitlistForm";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Shield, BookOpen, Clock, Brain, Users, ArrowUpRight } from "lucide-react";
 
-// Import custom screenshots if available
-// Example: import screenshot1 from "@assets/screenshot1.png";
-// For now we'll use undefined to show the placeholder UI
-const heroScreenshot = undefined;
-const whyFocusPassScreenshot = undefined;
+import heroScreenshot from "@assets/focus1.png";
+import whyFocusPassScreenshot from "@assets/focus2.png";
 
 // Feature data
 const features = [
