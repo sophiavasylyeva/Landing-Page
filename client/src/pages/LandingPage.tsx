@@ -6,11 +6,11 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { Shield, BookOpen, Clock, Brain, Users, ArrowUpRight } from "lucide-react";
 
 import heroScreenshot from "@assets/focus.png";
-import howItWorksScreenshot from "@assets/focus1.png";
+import howItWorksScreenshot from "@assets/focus5.png";
 import focus2 from "@assets/focus2.png";
 import focus3 from "@assets/focus3.png";
 import focus4 from "@assets/focus4.png";
-import focus5 from "@assets/focus5.png";
+import focus5 from "@assets/focus1.png";
 import focus7 from "@assets/focus7.png";
 
 // Feature data
