@@ -197,8 +197,8 @@ export default function LandingPage() {
           <SectionHeader title="HOW IT WORKS" />
 
           <div className="mt-16">
-            {/* Steps centered without the large side mockup */}
-            <div className="max-w-4xl mx-auto space-y-12">
+            {/* Steps side by side */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
                 { 
                   step: 1, 
@@ -222,17 +222,16 @@ export default function LandingPage() {
                   screenshot: focus8
                 }
               ].map((item, i) => (
-                <div key={i} className="flex flex-col md:flex-row gap-8 items-center md:items-start group">
+                <div key={i} className="flex flex-col gap-6 items-center text-center group">
                   <div className="flex-shrink-0 flex flex-col items-center">
                     <div className="w-14 h-14 bg-gray-900 rounded-2xl flex items-center justify-center shadow-lg group-hover:bg-primary transition-colors duration-300">
                       {item.icon}
                     </div>
-                    {i !== 2 && <div className="hidden md:block w-0.5 h-32 bg-gray-200 mt-4" />}
                   </div>
-                  <div className="pt-2 flex-1 text-center md:text-left">
-                    <h3 className="text-2xl font-bold font-display text-gray-900 mb-2">{item.title}</h3>
-                    <p className="text-gray-600 text-lg mb-8 max-w-xl mx-auto md:mx-0">{item.desc}</p>
-                    <div className="w-full max-w-[280px] mx-auto md:mx-0 transform group-hover:scale-105 transition-transform duration-500">
+                  <div className="pt-2 flex-1 flex flex-col items-center">
+                    <h3 className="text-xl font-bold font-display text-gray-900 mb-2 leading-tight">{item.title}</h3>
+                    <p className="text-gray-600 text-base mb-8 max-w-[280px]">{item.desc}</p>
+                    <div className="w-full max-w-[240px] transform group-hover:scale-105 transition-transform duration-500">
                        <PhoneMockup screenshotUrl={item.screenshot} />
                     </div>
                   </div>
