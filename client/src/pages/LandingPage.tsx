@@ -5,8 +5,13 @@ import { WaitlistForm } from "@/components/WaitlistForm";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Shield, BookOpen, Clock, Brain, Users, ArrowUpRight } from "lucide-react";
 
-import heroScreenshot from "@assets/focus1.png";
-import whyFocusPassScreenshot from "@assets/focus2.png";
+import heroScreenshot from "@assets/focus.png";
+import howItWorksScreenshot from "@assets/focus1.png";
+import focus2 from "@assets/focus2.png";
+import focus3 from "@assets/focus3.png";
+import focus4 from "@assets/focus4.png";
+import focus5 from "@assets/focus5.png";
+import focus7 from "@assets/focus7.png";
 
 // Feature data
 const features = [
@@ -190,39 +195,9 @@ export default function LandingPage() {
           <SectionHeader title="HOW IT WORKS" />
 
           <div className="flex flex-col lg:flex-row items-center gap-16">
-            {/* Left: Graphic */}
-            <div className="flex-1 relative">
-              <div className="w-full aspect-square max-w-[500px] mx-auto relative">
-                <div className="absolute inset-0 bg-primary/10 rounded-full blur-3xl" />
-                <div className="relative z-10 w-full h-full bg-gradient-to-br from-green-400 to-green-600 rounded-full shadow-2xl flex items-center justify-center blob-shape animate-pulse-slow">
-                  <div className="text-9xl opacity-20 text-white font-display font-black">1-2-3</div>
-                </div>
-                
-                {/* Floating Cards Over Graphic */}
-                <motion.div 
-                  className="absolute top-1/4 -right-10 bg-white p-4 rounded-xl shadow-lg max-w-[200px] z-20 hidden md:block"
-                  animate={{ y: [0, -10, 0] }}
-                  transition={{ duration: 4, repeat: Infinity }}
-                >
-                  <p className="font-bold text-sm">Parent Dashboard</p>
-                  <div className="h-2 bg-gray-100 rounded-full mt-2 w-full" />
-                  <div className="h-2 bg-gray-100 rounded-full mt-2 w-2/3" />
-                </motion.div>
-
-                 <motion.div 
-                  className="absolute bottom-1/4 -left-10 bg-white p-4 rounded-xl shadow-lg max-w-[200px] z-20 hidden md:block"
-                  animate={{ y: [0, 10, 0] }}
-                  transition={{ duration: 5, repeat: Infinity, delay: 1 }}
-                >
-                  <div className="flex gap-2 mb-2">
-                    <div className="w-8 h-8 rounded-full bg-orange-200" />
-                    <div className="flex-1">
-                      <div className="h-2 bg-gray-100 rounded-full w-full" />
-                      <div className="h-2 bg-gray-100 rounded-full mt-2 w-1/2" />
-                    </div>
-                  </div>
-                </motion.div>
-              </div>
+            {/* Left: Mockup */}
+            <div className="flex-1 w-full max-w-[400px] lg:max-w-none">
+              <PhoneMockup screenshotUrl={howItWorksScreenshot} />
             </div>
 
             {/* Right: Steps */}
@@ -322,9 +297,31 @@ export default function LandingPage() {
                  whileInView={{ opacity: 1, x: 0 }}
                  transition={{ duration: 0.8 }}
                >
-                 <PhoneMockup screenshotUrl={whyFocusPassScreenshot} />
+                 <PhoneMockup screenshotUrl={focus2} />
                </motion.div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* --- SCREENSHOT GALLERY --- */}
+      <section className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionHeader title="APP GALLERY" subtitle="Take a closer look at the FocusPass experience." />
+          
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+            {[focus3, focus4, focus5, focus7].map((img, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: i * 0.1 }}
+                className="relative aspect-[9/19] rounded-2xl overflow-hidden shadow-lg border border-gray-100"
+              >
+                <img src={img} alt={`App screenshot ${i + 1}`} className="w-full h-full object-cover" />
+              </motion.div>
+            ))}
           </div>
         </div>
       </section>
