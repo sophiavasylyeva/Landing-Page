@@ -4,7 +4,12 @@ import { PhoneMockup } from "@/components/PhoneMockup";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Shield, BookOpen, Clock, Brain, Users, ArrowUpRight } from "lucide-react";
-import logoImg from "@assets/logo.png"; // Placeholder usage for TS logic, we will build a CSS logo
+
+// Import custom screenshots if available
+// Example: import screenshot1 from "@assets/screenshot1.png";
+// For now we'll use undefined to show the placeholder UI
+const heroScreenshot = undefined;
+const whyFocusPassScreenshot = undefined;
 
 // Feature data
 const features = [
@@ -113,7 +118,7 @@ export default function LandingPage() {
 
             {/* Hero Visual */}
             <div className="flex-1 relative w-full max-w-[500px] lg:max-w-none">
-              <PhoneMockup />
+              <PhoneMockup screenshotUrl={heroScreenshot} />
               
               {/* Floating Element 1 */}
               <motion.div 
@@ -320,41 +325,7 @@ export default function LandingPage() {
                  whileInView={{ opacity: 1, x: 0 }}
                  transition={{ duration: 0.8 }}
                >
-                 {/* Simplified mockup for this section */}
-                 <div className="relative w-[300px] h-[580px] bg-gray-900 rounded-[40px] border-8 border-gray-800 shadow-2xl overflow-hidden mx-auto transform rotate-3 hover:rotate-0 transition-transform duration-500">
-                    <div className="absolute inset-0 bg-white">
-                      <div className="bg-orange-50 h-full w-full p-6 flex flex-col">
-                         <div className="mt-8 mb-6">
-                           <h3 className="font-display font-bold text-2xl text-gray-800">Your Progress</h3>
-                           <p className="text-gray-500">This week</p>
-                         </div>
-                         
-                         <div className="bg-white p-4 rounded-2xl shadow-sm mb-4">
-                           <div className="flex justify-between mb-2">
-                             <span className="font-bold text-gray-700">Math</span>
-                             <span className="text-green-500 font-bold">+45 min</span>
-                           </div>
-                           <div className="w-full bg-gray-100 h-2 rounded-full overflow-hidden">
-                             <div className="bg-green-500 w-3/4 h-full" />
-                           </div>
-                         </div>
-
-                         <div className="bg-white p-4 rounded-2xl shadow-sm mb-4">
-                           <div className="flex justify-between mb-2">
-                             <span className="font-bold text-gray-700">Reading</span>
-                             <span className="text-green-500 font-bold">+30 min</span>
-                           </div>
-                           <div className="w-full bg-gray-100 h-2 rounded-full overflow-hidden">
-                             <div className="bg-blue-500 w-1/2 h-full" />
-                           </div>
-                         </div>
-
-                         <div className="mt-auto bg-gray-900 text-white p-4 rounded-xl text-center font-bold">
-                           View Rewards
-                         </div>
-                      </div>
-                    </div>
-                 </div>
+                 <PhoneMockup screenshotUrl={whyFocusPassScreenshot} />
                </motion.div>
             </div>
           </div>
