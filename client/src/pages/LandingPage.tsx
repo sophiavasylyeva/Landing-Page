@@ -331,14 +331,14 @@ export default function LandingPage() {
       <footer className="bg-gray-900 text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-12 mb-12">
-            <div className="col-span-2">
+            <div className="col-span-full flex flex-col items-center text-center">
               <div className="flex items-center gap-2 mb-6">
-                <div className="w-8 h-8 bg-secondary rounded-lg flex items-center justify-center text-lg text-gray-900">
-                  🎯
+                <div className="w-10 h-10 overflow-hidden rounded-xl shadow-sm">
+                  <img src={appLogo} alt="FocusPass Logo" className="w-full h-full object-cover" />
                 </div>
-                <span className="font-display font-bold text-xl">FocusPass</span>
+                <span className="font-display font-bold text-2xl">FocusPass</span>
               </div>
-              <p className="text-gray-400 max-w-sm mb-6">
+              <p className="text-gray-400 max-w-sm mb-8">
                 Turning screen time battles into learning opportunities. 
                 Join the movement for healthier digital habits.
               </p>
@@ -351,29 +351,10 @@ export default function LandingPage() {
                 ))}
               </div>
             </div>
-
-            <div>
-              <h4 className="font-bold mb-6">Links</h4>
-              <ul className="space-y-4 text-gray-400">
-                <li className="hover:text-white cursor-pointer transition-colors">About Us</li>
-                <li className="hover:text-white cursor-pointer transition-colors">Careers</li>
-                <li className="hover:text-white cursor-pointer transition-colors">Blog</li>
-                <li className="hover:text-white cursor-pointer transition-colors">Privacy Policy</li>
-              </ul>
-            </div>
-
-            <div>
-              <h4 className="font-bold mb-6">Contact</h4>
-              <ul className="space-y-4 text-gray-400">
-                <li>hello@focuspass.com</li>
-                <li>Twitter: @focuspass</li>
-              </ul>
-            </div>
           </div>
           
-          <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+          <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-center items-center gap-4 text-sm text-gray-500">
             <p>&copy; {new Date().getFullYear()} FocusPass Inc. All rights reserved.</p>
-            <p>Made with ❤️ for families everywhere.</p>
           </div>
         </div>
       </footer>
