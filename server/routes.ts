@@ -9,6 +9,27 @@ export async function registerRoutes(
   app: Express
 ): Promise<Server> {
   
+  // Get all waitlist entries (protected with admin password)
+  app.get(api.waitlist.list.path, async (req, res) => {
+    try {
+      const adminPassword = process.env.ADMIN_PASSWORD;
+      const providedPassword = req.headers['x-admin-password'] as string;
+      
+      if (!adminPassword) {
+        return res.status(500).json({ message: "Admin password not configured" });
+      }
+      
+      if (!providedPassword || providedPassword !== adminPassword) {
+        return res.status(401).json({ message: "Unauthorized" });
+      }
+      
+      const entries = await storage.getAllWaitlistEntries();
+      res.json(entries);
+    } catch (err) {
+      throw err;
+    }
+  });
+
   // Waitlist Route
   app.post(api.waitlist.create.path, async (req, res) => {
     try {

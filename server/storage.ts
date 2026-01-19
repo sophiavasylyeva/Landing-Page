@@ -6,6 +6,7 @@ export interface IStorage {
   // Waitlist
   createWaitlistEntry(entry: InsertWaitlistEntry): Promise<WaitlistEntry>;
   getWaitlistEntryByEmail(email: string): Promise<WaitlistEntry | undefined>;
+  getAllWaitlistEntries(): Promise<WaitlistEntry[]>;
   
   // Contact
   createContactMessage(message: InsertContactMessage): Promise<ContactMessage>;
@@ -20,6 +21,11 @@ export class DatabaseStorage implements IStorage {
   async getWaitlistEntryByEmail(email: string): Promise<WaitlistEntry | undefined> {
     const [entry] = await db.select().from(waitlistEntries).where(eq(waitlistEntries.email, email));
     return entry;
+  }
+
+  async getAllWaitlistEntries(): Promise<WaitlistEntry[]> {
+    const entries = await db.select().from(waitlistEntries).orderBy(waitlistEntries.createdAt);
+    return entries;
   }
 
   async createContactMessage(message: InsertContactMessage): Promise<ContactMessage> {
