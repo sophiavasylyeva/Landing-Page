@@ -222,14 +222,12 @@ export default function LandingPage() {
                   <div className="pt-2 flex-1 flex flex-col items-center">
                     <h3 className="text-xl font-bold font-display text-gray-900 mb-2 leading-tight">{item.title}</h3>
                     <p className="text-gray-600 text-base mb-8 max-w-[280px]">{item.desc}</p>
-                    <div className="w-full max-w-[220px] transform group-hover:scale-105 transition-transform duration-500">
-                      <div className="aspect-[9/19] rounded-3xl overflow-hidden shadow-2xl border border-gray-200">
-                        <img
-                          src={item.screenshot}
-                          alt={item.title}
-                          className="w-full h-full object-cover object-top"
-                        />
-                      </div>
+                    <div className="flex justify-center transform group-hover:scale-105 transition-transform duration-500">
+                      <img
+                        src={item.screenshot}
+                        alt={item.title}
+                        className="h-[420px] w-auto rounded-3xl shadow-2xl border border-gray-200"
+                      />
                     </div>
                   </div>
                 </div>
@@ -298,18 +296,18 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader title="APP GALLERY" subtitle="Take a closer look at the FocusPass experience." />
           
-          <div className="flex flex-wrap justify-center gap-6">
+          <div className="flex flex-wrap justify-center items-end gap-6">
             {[screenshotTaskList, screenshotSendToParent, screenshotParentInbox, screenshotAllClear].map((img, i) => (
-              <motion.div
+              <motion.img
                 key={i}
+                src={img}
+                alt={`App screenshot ${i + 1}`}
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="relative w-[180px] sm:w-[220px] aspect-[9/19] rounded-2xl overflow-hidden shadow-lg border border-gray-100 bg-gray-50"
-              >
-                <img src={img} alt={`App screenshot ${i + 1}`} className="w-full h-full object-contain" />
-              </motion.div>
+                className="h-[420px] w-auto rounded-2xl shadow-lg border border-gray-100"
+              />
             ))}
           </div>
         </div>
