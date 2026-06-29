@@ -225,7 +225,7 @@ export default function LandingPage() {
                     <img
                       src={item.screenshot}
                       alt={item.title}
-                      className="w-full max-w-[260px] h-auto rounded-2xl shadow-xl transform group-hover:scale-105 transition-transform duration-500"
+                      className="w-[240px] h-[440px] object-cover object-top rounded-2xl shadow-xl transform group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
                 </div>
@@ -304,7 +304,7 @@ export default function LandingPage() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="w-[220px] h-auto rounded-2xl shadow-lg"
+                className="w-[240px] h-[440px] object-cover object-top rounded-2xl shadow-lg"
               />
             ))}
           </div>
