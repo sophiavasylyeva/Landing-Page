@@ -294,7 +294,7 @@ export default function LandingPage() {
           <SectionHeader title="APP GALLERY" subtitle="Take a closer look at the FocusPass experience." />
           
           <div className="flex flex-wrap justify-center items-start gap-6">
-            {[screenshotTaskList, screenshotSendToParent, screenshotEarned, screenshotParentInbox].map((img, i) => (
+            {[screenshotTaskList, screenshotParentInbox].map((img, i) => (
               <motion.img
                 key={i}
                 src={img}
