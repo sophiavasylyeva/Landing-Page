@@ -202,14 +202,14 @@ export default function LandingPage() {
                   title: "KIDS COMPLETE TASKS", 
                   desc: "Make your bed, water the plants, put away laundry — real tasks that earn real screen time.",
                   icon: <CheckSquare className="w-6 h-6 text-white" />,
-                  screenshot: screenshotTaskList
+                  screenshot: screenshotSendToParent
                 },
                 { 
                   step: 3, 
                   title: "SCREEN TIME IS UNLOCKED", 
                   desc: "Parents approve, minutes are awarded, and apps unlock. No task, no TikTok.",
                   icon: <ArrowUpRight className="w-6 h-6 text-white" />,
-                  screenshot: screenshotParentInbox
+                  screenshot: screenshotEarned
                 }
               ].map((item, i) => (
                 <div key={i} className="flex flex-col gap-6 items-center text-center group">
