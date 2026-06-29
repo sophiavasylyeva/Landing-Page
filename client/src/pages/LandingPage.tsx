@@ -5,13 +5,12 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { Shield, CheckSquare, Clock, Smartphone, Users, ArrowUpRight } from "lucide-react";
 
 import appLogo from "@assets/logo_1768771315243.png";
-import heroScreenshot from "@assets/focus.png";
-import screenshotParentSetup from "@assets/Screenshot_2026-06-23_144501_1782244251920.png";
-import screenshotTaskList from "@assets/Screenshot_2026-06-23_144531_1782244251923.png";
-import screenshotSendToParent from "@assets/Screenshot_2026-06-23_144602_1782244251922.png";
-import screenshotParentInbox from "@assets/Screenshot_2026-06-23_144622_1782244251924.png";
-import screenshotAllClear from "@assets/Screenshot_2026-06-23_144932_1782244251924.png";
 import screenshotLocked from "@assets/Screenshot_2026-06-23_145004_1782244251923.png";
+import screenshotParentSetup from "@assets/Screenshot_2026-06-29_at_1.27.58_PM_1782757849574.png";
+import screenshotTaskList from "@assets/Screenshot_2026-06-29_at_1.28.41_PM_1782757842893.png";
+import screenshotSendToParent from "@assets/Screenshot_2026-06-29_at_1.28.54_PM_1782757834026.png";
+import screenshotParentInbox from "@assets/Screenshot_2026-06-29_at_1.29.09_PM_1782757830612.png";
+import screenshotEarned from "@assets/Screenshot_2026-06-29_at_1.29.30_PM_1782757791399.png";
 
 const features = [
   {
@@ -225,7 +224,7 @@ export default function LandingPage() {
                     <img
                       src={item.screenshot}
                       alt={item.title}
-                      className="w-[240px] h-[440px] object-contain drop-shadow-xl transform group-hover:scale-105 transition-transform duration-500"
+                      className="w-[240px] h-[380px] object-cover object-top rounded-2xl shadow-xl transform group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
                 </div>
@@ -295,7 +294,7 @@ export default function LandingPage() {
           <SectionHeader title="APP GALLERY" subtitle="Take a closer look at the FocusPass experience." />
           
           <div className="flex flex-wrap justify-center items-start gap-6">
-            {[screenshotTaskList, screenshotSendToParent, screenshotParentInbox, screenshotAllClear].map((img, i) => (
+            {[screenshotTaskList, screenshotSendToParent, screenshotEarned, screenshotParentInbox].map((img, i) => (
               <motion.img
                 key={i}
                 src={img}
@@ -304,7 +303,7 @@ export default function LandingPage() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="w-[240px] h-[440px] object-contain drop-shadow-lg"
+                className="w-[240px] h-[380px] object-cover object-top rounded-2xl shadow-lg"
               />
             ))}
           </div>
