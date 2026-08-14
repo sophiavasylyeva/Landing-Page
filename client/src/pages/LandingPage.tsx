@@ -13,7 +13,7 @@ import screenshotTimeUnlocked from "@assets/IMG_4458_1786740258241.PNG";
 import galleryParentDashboard from "@assets/IMG_4452_1786740360336.PNG";
 import galleryAssignTask from "@assets/IMG_4455_1786740363051.PNG";
 import galleryParentalPin from "@assets/IMG_4454_1786740365866.PNG";
-import screenshotChildDashboard from "@assets/Screenshot2026-08-07at2.51.31PM_1786739142954.jpeg";
+import screenshotWelcome from "@assets/IMG_4459_1786740648499.PNG";
 
 const features = [
   {
@@ -114,7 +114,7 @@ export default function LandingPage() {
             </div>
 
             <div className="flex-1 relative w-full max-w-[500px] lg:max-w-none">
-               <PhoneMockup screenshotUrl={screenshotChildDashboard} />
+               <PhoneMockup screenshotUrl={screenshotWelcome} />
               
               {/* Floating Element 1 */}
               <motion.div 

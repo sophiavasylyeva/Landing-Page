@@ -24,7 +24,7 @@ export function PhoneMockup({ screenshotUrl }: PhoneMockupProps) {
           <img 
             src={screenshotUrl} 
             alt="App Screenshot" 
-            className="w-full h-full object-contain"
+            className="w-full h-full object-cover"
           />
         ) : (
           /* App UI Content Placeholder */
