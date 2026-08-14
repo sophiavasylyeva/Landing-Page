@@ -10,8 +10,9 @@ import screenshotScreenTimeRules from "@assets/IMG_4453_1786739800267.PNG";
 import screenshotParentApproves from "@assets/IMG_4456_1786739910651.PNG";
 import screenshotKidsTasks from "@assets/IMG_4457_1786740242310.PNG";
 import screenshotTimeUnlocked from "@assets/IMG_4458_1786740258241.PNG";
-import screenshotParentDashboard from "@assets/Screenshot_2026-08-07_at_2.51.46_PM_1786739138998.png";
-import screenshotParentDashboardCompact from "@assets/Screenshot_2026-08-07_at_2.52.24_PM_1786739141172.png";
+import galleryParentDashboard from "@assets/IMG_4452_1786740360336.PNG";
+import galleryAssignTask from "@assets/IMG_4455_1786740363051.PNG";
+import galleryParentalPin from "@assets/IMG_4454_1786740365866.PNG";
 import screenshotChildDashboard from "@assets/Screenshot2026-08-07at2.51.31PM_1786739142954.jpeg";
 
 const features = [
@@ -301,7 +302,7 @@ export default function LandingPage() {
            <SectionHeader title="APP GALLERY" subtitle="A first look at the FocusPass experience." />
           
           <div className="flex flex-wrap justify-center items-start gap-6">
-             {[screenshotParentDashboard, screenshotParentDashboardCompact, screenshotChildDashboard].map((img, i) => (
+             {[galleryParentDashboard, galleryAssignTask, galleryParentalPin].map((img, i) => (
               <motion.img
                 key={i}
                 src={img}
