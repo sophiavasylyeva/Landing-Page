@@ -8,6 +8,8 @@ import { Shield, CheckSquare, ArrowUpRight } from "lucide-react";
 import brandLogo from "@assets/focuspass-wordmark.png";
 import screenshotScreenTimeRules from "@assets/IMG_4453_1786739800267.PNG";
 import screenshotParentApproves from "@assets/IMG_4456_1786739910651.PNG";
+import screenshotKidsTasks from "@assets/IMG_4457_1786740242310.PNG";
+import screenshotTimeUnlocked from "@assets/IMG_4458_1786740258241.PNG";
 import screenshotParentDashboard from "@assets/Screenshot_2026-08-07_at_2.51.46_PM_1786739138998.png";
 import screenshotParentDashboardCompact from "@assets/Screenshot_2026-08-07_at_2.52.24_PM_1786739141172.png";
 import screenshotChildDashboard from "@assets/Screenshot2026-08-07at2.51.31PM_1786739142954.jpeg";
@@ -200,7 +202,7 @@ export default function LandingPage() {
                   title: "KIDS COMPLETE TASKS", 
                   desc: "Make your bed, water the plants, put away laundry — real tasks that earn real screen time.",
                   icon: <CheckSquare className="w-6 h-6 text-white" />,
-                   screenshot: screenshotChildDashboard
+                   screenshot: screenshotKidsTasks
                 },
                 { 
                   step: 3, 
@@ -214,7 +216,7 @@ export default function LandingPage() {
                   title: "SCREEN TIME IS UNLOCKED", 
                   desc: "Minutes are awarded and apps unlock. No task, no TikTok.",
                   icon: <ArrowUpRight className="w-6 h-6 text-white" />,
-                   screenshot: screenshotParentDashboard
+                   screenshot: screenshotTimeUnlocked
                 }
               ].map((item, i) => (
                 <div key={i} className="flex flex-col gap-6 items-center text-center group">
