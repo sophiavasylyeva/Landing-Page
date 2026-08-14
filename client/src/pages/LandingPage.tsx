@@ -232,7 +232,7 @@ export default function LandingPage() {
                     <img
                       src={item.screenshot}
                       alt={item.title}
-                       className="w-[240px] h-[380px] object-contain rounded-2xl shadow-xl transform group-hover:scale-105 transition-transform duration-500 bg-green-50"
+                       className="w-[240px] h-auto rounded-[1.75rem] shadow-xl transform group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
                 </div>
@@ -311,7 +311,7 @@ export default function LandingPage() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                 className="w-[240px] h-[380px] object-contain rounded-2xl shadow-lg bg-green-50"
+                 className="w-[240px] h-auto rounded-[1.75rem] shadow-lg"
               />
             ))}
           </div>
@@ -333,13 +333,6 @@ export default function LandingPage() {
                 Turning screen time battles into productive habits. 
                  Join the beta for healthier screen-time habits.
               </p>
-              <div className="flex gap-4">
-                {[1, 2, 3].map(i => (
-                  <div key={i} className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary cursor-pointer transition-colors">
-                    <div className="w-4 h-4 bg-gray-600 rounded-sm" />
-                  </div>
-                ))}
-              </div>
             </div>
           </div>
           
