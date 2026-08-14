@@ -55,7 +55,7 @@ export default function AdminPage() {
               </div>
               <div>
                 <h1 className="text-xl font-bold font-display text-gray-900">Admin Access</h1>
-                <p className="text-sm text-gray-500">Enter password to view waitlist</p>
+                <p className="text-sm text-gray-500">Enter password to view beta signups</p>
               </div>
             </div>
             <form onSubmit={handleSubmit} className="space-y-4">
@@ -95,7 +95,7 @@ export default function AdminPage() {
                 <Users className="w-6 h-6 text-primary" />
               </div>
               <div>
-                <h1 className="text-2xl font-bold font-display text-gray-900">Waitlist Signups</h1>
+                <h1 className="text-2xl font-bold font-display text-gray-900">Beta Signups</h1>
                 <p className="text-gray-500">
                   {isLoading ? "Loading..." : `${entries?.length || 0} people have signed up`}
                 </p>
@@ -106,11 +106,11 @@ export default function AdminPage() {
           {isLoading ? (
             <div className="p-12 text-center">
               <div className="animate-spin w-8 h-8 border-2 border-primary border-t-transparent rounded-full mx-auto mb-4" />
-              <p className="text-gray-500">Loading waitlist entries...</p>
+              <p className="text-gray-500">Loading beta signups...</p>
             </div>
           ) : error ? (
             <div className="p-12 text-center">
-              <p className="text-red-500">Failed to load waitlist entries</p>
+              <p className="text-red-500">Failed to load beta signups</p>
             </div>
           ) : entries && entries.length > 0 ? (
             <div className="divide-y divide-gray-100">
@@ -146,7 +146,7 @@ export default function AdminPage() {
                 <Mail className="w-8 h-8 text-gray-400" />
               </div>
               <p className="text-gray-500 mb-2">No signups yet</p>
-              <p className="text-sm text-gray-400">When people join your waitlist, they'll appear here.</p>
+              <p className="text-sm text-gray-400">When people join the beta, they’ll appear here.</p>
             </div>
           )}
         </div>

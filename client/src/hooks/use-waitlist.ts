@@ -1,5 +1,6 @@
 import { useMutation } from "@tanstack/react-query";
-import { api, type InsertWaitlistEntry, type InsertContactMessage } from "@shared/routes";
+import { api } from "@shared/routes";
+import type { InsertWaitlistEntry, InsertContactMessage } from "@shared/schema";
 import { useToast } from "@/hooks/use-toast";
 
 export function useWaitlist() {
@@ -15,7 +16,7 @@ export function useWaitlist() {
 
       if (!res.ok) {
         const error = await res.json();
-        throw new Error(error.message || "Failed to join waitlist");
+        throw new Error(error.message || "Failed to join the beta");
       }
       
       return api.waitlist.create.responses[201].parse(await res.json());
@@ -23,7 +24,7 @@ export function useWaitlist() {
     onSuccess: () => {
       toast({
         title: "Welcome aboard! 🎉",
-        description: "You've successfully joined the waitlist. We'll be in touch soon!",
+          description: "We’ll email or text you when FocusPass is ready.",
         variant: "default",
       });
     },

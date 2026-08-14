@@ -5,28 +5,28 @@
 @tailwind utilities;
 
 :root {
-  /* Soft Green Palette - Friendly & Calming */
-  --primary: 142 76% 56%;       /* #34d399 */
+  /* FocusPass brand palette — accessible greens with a warm cream neutral */
+  --primary: 122 65% 29%;       /* #1A7B1E */
   --primary-foreground: 0 0% 100%;
   
-  --secondary: 32 98% 83%;      /* #fdba74 - Soft Orange/Peach */
-  --secondary-foreground: 20 80% 20%;
+  --secondary: 76 76% 85%;      /* #C5F7BD */
+  --secondary-foreground: 123 91% 14%; /* #034506 */
 
-  --accent: 45 93% 67%;         /* #fcd34d - Sunny Yellow */
-  --accent-foreground: 20 80% 20%;
+  --accent: 115 100% 91%;       /* #D6FFD0 */
+  --accent-foreground: 123 91% 14%; /* #034506 */
 
   --background: 0 0% 100%;
-  --foreground: 222 47% 11%;    /* Dark Slate */
+  --foreground: 123 91% 14%;    /* #034506 */
 
-  --muted: 150 20% 96%;
-  --muted-foreground: 215 16% 47%;
+  --muted: 53 44% 91%;           /* #F1EFDE */
+  --muted-foreground: 123 66% 23%; /* #146318 */
 
   --card: 0 0% 100%;
   --card-foreground: 222 47% 11%;
   
-  --border: 214 32% 91%;
-  --input: 214 32% 91%;
-  --ring: 142 76% 56%;
+  --border: 115 100% 91%;        /* #D6FFD0 */
+  --input: 113 49% 71%;          /* #9BDA92 */
+  --ring: 122 65% 29%;           /* #1A7B1E */
 
   --radius: 1rem;
 

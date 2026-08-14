@@ -31,11 +31,11 @@ export function WaitlistForm() {
             key="success"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="bg-green-50 border border-green-200 rounded-2xl p-6 text-center shadow-lg shadow-green-900/5"
+            className="bg-[#D6FFD0] border border-[#9BDA92] rounded-2xl p-6 text-center shadow-lg shadow-[#034506]/5"
           >
-            <CheckCircle2 className="w-12 h-12 text-green-500 mx-auto mb-3" />
-            <h3 className="text-xl font-bold text-green-800 mb-1 font-display">You're on the list!</h3>
-            <p className="text-green-700">We'll let you know as soon as FocusPass is ready.</p>
+            <CheckCircle2 className="w-12 h-12 text-[#1A7B1E] mx-auto mb-3" />
+            <h3 className="text-xl font-bold text-[#146318] mb-1 font-display">You’re in the beta!</h3>
+            <p className="text-[#146318]">We’ll reach out when FocusPass is ready for you.</p>
           </motion.div>
         ) : (
           <motion.form
@@ -49,7 +49,8 @@ export function WaitlistForm() {
             <div className="flex-1">
               <input
                 {...form.register("email")}
-                placeholder="Email me when it is ready"
+                placeholder="Email or phone number"
+                aria-label="Email or phone number"
                 className="w-full px-6 py-4 rounded-xl border-2 border-transparent bg-white shadow-lg text-gray-900 placeholder:text-gray-400 focus:outline-none focus:border-primary/50 focus:ring-4 focus:ring-primary/10 transition-all"
               />
               {form.formState.errors.email && (
@@ -61,13 +62,13 @@ export function WaitlistForm() {
             <button
               type="submit"
               disabled={isPending}
-              className="px-8 py-4 rounded-xl font-bold text-white bg-gray-900 hover:bg-gray-800 active:scale-95 transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-2 whitespace-nowrap"
+              className="px-8 py-4 rounded-xl font-bold text-white bg-[#034506] hover:bg-[#146318] active:scale-95 transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-2 whitespace-nowrap"
             >
               {isPending ? (
                 <Loader2 className="w-5 h-5 animate-spin" />
               ) : (
                 <>
-                  Join Waitlist <ArrowRight className="w-5 h-5" />
+                  Join the beta <ArrowRight className="w-5 h-5" />
                 </>
               )}
             </button>

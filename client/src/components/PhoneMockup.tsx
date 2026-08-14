@@ -28,13 +28,13 @@ export function PhoneMockup({ screenshotUrl }: PhoneMockupProps) {
           />
         ) : (
           /* App UI Content Placeholder */
-          <div className="absolute top-0 w-full h-full bg-[#ECFDF5] flex flex-col">
+              <div className="absolute top-0 w-full h-full bg-[#D6FFD0] flex flex-col">
             {/* Status Bar */}
             <div className="h-10 w-full flex justify-between items-center px-6 pt-2">
-              <span className="text-xs font-bold text-green-800">9:41</span>
+              <span className="text-xs font-bold text-[#146318]">9:41</span>
               <div className="flex gap-1">
-                <div className="w-4 h-4 rounded-full bg-green-800/20"></div>
-                <div className="w-4 h-4 rounded-full bg-green-800/20"></div>
+                  <div className="w-4 h-4 rounded-full bg-[#146318]/20"></div>
+                  <div className="w-4 h-4 rounded-full bg-[#146318]/20"></div>
               </div>
             </div>
 
@@ -43,26 +43,26 @@ export function PhoneMockup({ screenshotUrl }: PhoneMockupProps) {
               <div className="w-16 h-16 overflow-hidden rounded-2xl shadow-sm mb-4">
                 <img src={appLogo} alt="FocusPass Logo" className="w-full h-full object-cover" />
               </div>
-              <h3 className="font-display font-bold text-xl text-green-900">FocusPass</h3>
-              <p className="text-sm text-green-700 mt-1">Ready to learn?</p>
+              <h3 className="font-display font-bold text-xl text-[#034506]">FocusPass</h3>
+              <p className="text-sm text-[#146318] mt-1">Ready to learn?</p>
             </div>
 
             {/* Activity Card */}
             <div className="px-4 mt-2">
-              <div className="bg-white p-5 rounded-2xl shadow-sm border border-green-100 mb-4">
+              <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#C5F7BD] mb-4">
                 <div className="flex justify-between items-start mb-3">
-                  <span className="bg-orange-100 text-orange-700 text-xs font-bold px-2 py-1 rounded-full">Science</span>
+                  <span className="bg-[#F1EFDE] text-[#146318] text-xs font-bold px-2 py-1 rounded-full">Science</span>
                   <span className="text-xs font-medium text-gray-400">5 min</span>
                 </div>
                 <h4 className="font-bold text-gray-800 mb-1">Space Trivia</h4>
                 <p className="text-xs text-gray-500 mb-4">Complete this quiz to unlock 30m of screen time.</p>
                 <div className="w-full bg-gray-100 h-2 rounded-full overflow-hidden">
-                  <div className="bg-orange-400 w-2/3 h-full rounded-full"></div>
+                  <div className="bg-[#81C784] w-2/3 h-full rounded-full"></div>
                 </div>
               </div>
 
               {/* Locked App */}
-              <div className="bg-white/50 p-4 rounded-2xl border border-green-50 flex items-center gap-4 opacity-75">
+              <div className="bg-white/50 p-4 rounded-2xl border border-[#C5F7BD] flex items-center gap-4 opacity-75">
                 <div className="w-10 h-10 bg-gray-200 rounded-xl flex items-center justify-center text-xl grayscale">
                   🎮
                 </div>
@@ -78,7 +78,7 @@ export function PhoneMockup({ screenshotUrl }: PhoneMockupProps) {
 
             {/* Bottom Button */}
             <div className="mt-auto p-6 pb-8">
-              <div className="w-full bg-green-500 text-white font-bold py-4 rounded-xl text-center shadow-lg shadow-green-500/20">
+              <div className="w-full bg-[#1A7B1E] text-white font-bold py-4 rounded-xl text-center shadow-lg shadow-[#1A7B1E]/20">
                 Start Activity
               </div>
             </div>

@@ -9,7 +9,7 @@ export async function registerRoutes(
   app: Express
 ): Promise<Server> {
   
-  // Get all waitlist entries (protected with admin password)
+  // Get all beta signups (protected with admin password)
   app.get(api.waitlist.list.path, async (req, res) => {
     try {
       const adminPassword = process.env.ADMIN_PASSWORD;
@@ -30,14 +30,14 @@ export async function registerRoutes(
     }
   });
 
-  // Waitlist Route
+  // Beta signup route
   app.post(api.waitlist.create.path, async (req, res) => {
     try {
       const input = api.waitlist.create.input.parse(req.body);
       
       const existing = await storage.getWaitlistEntryByEmail(input.email);
       if (existing) {
-        return res.status(409).json({ message: "Email already in waitlist" });
+        return res.status(409).json({ message: "That contact is already signed up" });
       }
 
       const entry = await storage.createWaitlistEntry(input);

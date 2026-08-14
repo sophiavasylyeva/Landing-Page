@@ -2,15 +2,12 @@ import { motion } from "framer-motion";
 import { PhoneMockup } from "@/components/PhoneMockup";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { SectionHeader } from "@/components/SectionHeader";
-import { Shield, CheckSquare, Clock, Smartphone, Users, ArrowUpRight } from "lucide-react";
+import { Shield, CheckSquare, ArrowUpRight } from "lucide-react";
 
-import appLogo from "@assets/logo_1768771315243.png";
-import screenshotLocked from "@assets/Screenshot_2026-06-23_145004_1782244251923.png";
-import screenshotParentSetup from "@assets/Screenshot_2026-06-29_at_1.27.58_PM_1782757849574.png";
-import screenshotTaskList from "@assets/Screenshot_2026-06-29_at_1.28.41_PM_1782757842893.png";
-import screenshotSendToParent from "@assets/Screenshot_2026-06-29_at_1.28.54_PM_1782757834026.png";
-import screenshotParentInbox from "@assets/Screenshot_2026-06-29_at_1.29.09_PM_1782757830612.png";
-import screenshotEarned from "@assets/Screenshot_2026-06-29_at_1.29.30_PM_1782757791399.png";
+import brandLogo from "@assets/focuspass-wordmark.png";
+import screenshotParentDashboard from "@assets/Screenshot_2026-08-07_at_2.51.46_PM_1786739138998.png";
+import screenshotParentDashboardCompact from "@assets/Screenshot_2026-08-07_at_2.52.24_PM_1786739141172.png";
+import screenshotChildDashboard from "@assets/Screenshot2026-08-07at2.51.31PM_1786739142954.jpeg";
 
 const features = [
   {
@@ -56,12 +53,9 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center gap-2 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
-              <div className="w-10 h-10 overflow-hidden rounded-xl shadow-sm">
-                <img src={appLogo} alt="FocusPass Logo" className="w-full h-full object-cover" />
+              <div className="w-[154px] h-10 overflow-hidden rounded-xl shadow-sm bg-[#1A7B1E]">
+                <img src={brandLogo} alt="FocusPass" className="w-full h-full object-contain" />
               </div>
-              <span className="font-display font-bold text-2xl tracking-tight text-gray-900">
-                FocusPass
-              </span>
             </div>
 
             <div className="hidden md:flex items-center gap-8">
@@ -72,7 +66,7 @@ export default function LandingPage() {
                 onClick={() => scrollToSection('hero')}
                 className="bg-primary hover:bg-primary/90 text-white px-5 py-2.5 rounded-full font-bold text-sm shadow-lg shadow-primary/25 transition-all hover:-translate-y-0.5"
               >
-                Join Waitlist
+                 Join the beta
               </button>
             </div>
           </div>
@@ -93,27 +87,27 @@ export default function LandingPage() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
               >
-                <span className="inline-block px-4 py-1.5 rounded-full bg-green-100 text-green-700 font-bold text-sm mb-6 tracking-wide uppercase">
-                  Coming Soon 🚀
+                <span className="inline-block px-4 py-1.5 rounded-full bg-[#D6FFD0] text-[#146318] font-bold text-sm mb-6 tracking-wide uppercase">
+                   BETA ACCESS · COMING SOON
                 </span>
                 <h1 className="text-5xl lg:text-7xl font-display font-extrabold leading-[1.1] mb-6 text-gray-900">
-                  Chores First. <br />
+                   Real Life First. <br />
                   <span className="text-primary">Screen Time Earned.</span>
                 </h1>
                 <p className="text-xl text-gray-600 mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                  FocusPass helps families build real-life habits by turning device time into a reward.
-                  Kids earn access to their favorite apps by completing productive tasks at home — first.
+                   FocusPass helps families build real-life habits by turning device time into a reward.
+                   Kids earn access to their favorite apps by completing productive tasks at home — first.
                 </p>
 
                 <div className="flex flex-col items-center lg:items-start gap-4">
-                  <p className="font-bold text-sm text-gray-400 uppercase tracking-widest">Join the Waitlist!</p>
+                   <p className="font-bold text-sm text-gray-400 uppercase tracking-widest">Join the beta</p>
                   <WaitlistForm />
                 </div>
               </motion.div>
             </div>
 
             <div className="flex-1 relative w-full max-w-[500px] lg:max-w-none">
-              <PhoneMockup screenshotUrl={screenshotLocked} />
+               <PhoneMockup screenshotUrl={screenshotChildDashboard} />
               
               {/* Floating Element 1 */}
               <motion.div 
@@ -122,10 +116,10 @@ export default function LandingPage() {
                 className="absolute top-20 -left-10 lg:-left-20 bg-white p-4 rounded-2xl shadow-xl border border-gray-100 hidden sm:block z-20"
               >
                 <div className="flex items-center gap-3">
-                  <div className="bg-green-100 p-2 rounded-lg text-xl">✅</div>
+                  <div className="bg-[#D6FFD0] p-2 rounded-lg text-xl">✅</div>
                   <div>
                     <p className="font-bold text-gray-800 text-sm">Made your bed</p>
-                    <p className="text-xs text-green-600 font-bold">+5 min unlocked</p>
+                    <p className="text-xs text-[#1A7B1E] font-bold">+5 min unlocked</p>
                   </div>
                 </div>
               </motion.div>
@@ -137,7 +131,7 @@ export default function LandingPage() {
                 className="absolute bottom-40 -right-5 lg:-right-10 bg-white p-4 rounded-2xl shadow-xl border border-gray-100 hidden sm:block z-20"
               >
                 <div className="flex items-center gap-3">
-                  <div className="bg-orange-100 p-2 rounded-lg text-xl">⏳</div>
+                  <div className="bg-[#F1EFDE] p-2 rounded-lg text-xl">⏳</div>
                   <div>
                     <p className="font-bold text-gray-800 text-sm">Screen Time Limit</p>
                     <p className="text-xs text-gray-500">2 hr daily cap</p>
@@ -150,7 +144,7 @@ export default function LandingPage() {
       </section>
 
       {/* --- FEATURES SECTION --- */}
-      <section id="features" className="py-24 bg-gray-50">
+      <section id="features" className="py-24 bg-[#F1EFDE]/45">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader 
             title="FEATURES" 
@@ -165,9 +159,9 @@ export default function LandingPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl hover:border-primary/20 transition-all duration-300 group"
+                className="bg-white p-8 rounded-3xl shadow-sm border border-[#D6FFD0] hover:shadow-xl hover:border-primary/40 transition-all duration-300 group"
               >
-                <div className="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform duration-300 shadow-sm">
+                <div className="w-16 h-16 bg-[#D6FFD0] rounded-2xl flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform duration-300 shadow-sm">
                   {feature.icon}
                 </div>
                 <h3 className="text-xl font-bold font-display mb-3 text-gray-900 group-hover:text-primary transition-colors">
@@ -195,26 +189,26 @@ export default function LandingPage() {
                   title: "PARENTS SET THE RULES", 
                   desc: "Set a daily screen time cap and choose which apps are locked until tasks are done.",
                   icon: <Shield className="w-6 h-6 text-white" />,
-                  screenshot: screenshotParentSetup
+                   screenshot: screenshotParentDashboardCompact
                 },
                 { 
                   step: 2, 
                   title: "KIDS COMPLETE TASKS", 
                   desc: "Make your bed, water the plants, put away laundry — real tasks that earn real screen time.",
                   icon: <CheckSquare className="w-6 h-6 text-white" />,
-                  screenshot: screenshotSendToParent
+                   screenshot: screenshotChildDashboard
                 },
                 { 
                   step: 3, 
                   title: "SCREEN TIME IS UNLOCKED", 
                   desc: "Parents approve, minutes are awarded, and apps unlock. No task, no TikTok.",
                   icon: <ArrowUpRight className="w-6 h-6 text-white" />,
-                  screenshot: screenshotEarned
+                   screenshot: screenshotParentDashboard
                 }
               ].map((item, i) => (
                 <div key={i} className="flex flex-col gap-6 items-center text-center group">
                   <div className="flex-shrink-0 flex flex-col items-center">
-                    <div className="w-14 h-14 bg-gray-900 rounded-2xl flex items-center justify-center shadow-lg group-hover:bg-primary transition-colors duration-300">
+                    <div className="w-14 h-14 bg-[#034506] rounded-2xl flex items-center justify-center shadow-lg group-hover:bg-primary transition-colors duration-300">
                       {item.icon}
                     </div>
                   </div>
@@ -224,7 +218,7 @@ export default function LandingPage() {
                     <img
                       src={item.screenshot}
                       alt={item.title}
-                      className="w-[240px] h-[380px] object-cover object-top rounded-2xl shadow-xl transform group-hover:scale-105 transition-transform duration-500"
+                       className="w-[240px] h-[380px] object-contain rounded-2xl shadow-xl transform group-hover:scale-105 transition-transform duration-500 bg-green-50"
                     />
                   </div>
                 </div>
@@ -263,7 +257,7 @@ export default function LandingPage() {
                       "Scales from younger kids to teens"
                     ].map((item, i) => (
                       <li key={i} className="flex items-center gap-3">
-                        <div className="w-6 h-6 rounded-full bg-green-500 flex items-center justify-center flex-shrink-0">
+                        <div className="w-6 h-6 rounded-full bg-[#1A7B1E] flex items-center justify-center flex-shrink-0">
                           <span className="text-white text-xs font-bold">✓</span>
                         </div>
                         <span className="text-gray-800 font-medium">{item}</span>
@@ -291,10 +285,10 @@ export default function LandingPage() {
       {/* --- SCREENSHOT GALLERY --- */}
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeader title="APP GALLERY" subtitle="Take a closer look at the FocusPass experience." />
+           <SectionHeader title="APP GALLERY" subtitle="A first look at the FocusPass experience." />
           
           <div className="flex flex-wrap justify-center items-start gap-6">
-            {[screenshotTaskList, screenshotParentInbox].map((img, i) => (
+             {[screenshotParentDashboard, screenshotParentDashboardCompact, screenshotChildDashboard].map((img, i) => (
               <motion.img
                 key={i}
                 src={img}
@@ -303,7 +297,7 @@ export default function LandingPage() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="w-[240px] h-[380px] object-cover object-top rounded-2xl shadow-lg"
+                 className="w-[240px] h-[380px] object-contain rounded-2xl shadow-lg bg-green-50"
               />
             ))}
           </div>
@@ -311,19 +305,18 @@ export default function LandingPage() {
       </section>
 
       {/* --- FOOTER --- */}
-      <footer className="bg-gray-900 text-white py-16">
+      <footer className="bg-[#034506] text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div className="col-span-full flex flex-col items-center text-center">
               <div className="flex items-center gap-2 mb-6">
-                <div className="w-10 h-10 overflow-hidden rounded-xl shadow-sm">
-                  <img src={appLogo} alt="FocusPass Logo" className="w-full h-full object-cover" />
+                <div className="w-[154px] h-10 overflow-hidden rounded-xl shadow-sm bg-[#1A7B1E]">
+                   <img src={brandLogo} alt="FocusPass" className="w-full h-full object-contain" />
                 </div>
-                <span className="font-display font-bold text-2xl">FocusPass</span>
               </div>
               <p className="text-gray-400 max-w-sm mb-8">
                 Turning screen time battles into productive habits. 
-                Join the movement for healthier families.
+                 Join the beta for healthier screen-time habits.
               </p>
               <div className="flex gap-4">
                 {[1, 2, 3].map(i => (
