@@ -6,6 +6,8 @@ import { FocusPassIcon } from "@/components/FocusPassIcon";
 import { Shield, CheckSquare, ArrowUpRight } from "lucide-react";
 
 import brandLogo from "@assets/focuspass-wordmark.png";
+import screenshotScreenTimeRules from "@assets/IMG_4453_1786739800267.PNG";
+import screenshotParentApproves from "@assets/IMG_4456_1786739910651.PNG";
 import screenshotParentDashboard from "@assets/Screenshot_2026-08-07_at_2.51.46_PM_1786739138998.png";
 import screenshotParentDashboardCompact from "@assets/Screenshot_2026-08-07_at_2.52.24_PM_1786739141172.png";
 import screenshotChildDashboard from "@assets/Screenshot2026-08-07at2.51.31PM_1786739142954.jpeg";
@@ -53,12 +55,12 @@ export default function LandingPage() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-lg border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-20">
-            <div className="flex items-center gap-2 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
+            <button type="button" aria-label="Back to top" className="flex items-center gap-2 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
               <FocusPassIcon className="h-10 w-10 shrink-0" />
               <div className="w-[154px] h-10 overflow-hidden rounded-xl shadow-sm bg-[#1A7B1E]">
                 <img src={brandLogo} alt="FocusPass" className="w-full h-full object-contain" />
               </div>
-            </div>
+            </button>
 
             <div className="hidden md:flex items-center gap-8">
               <button onClick={() => scrollToSection('features')} className="text-sm font-semibold text-gray-600 hover:text-primary transition-colors">FEATURES</button>
@@ -184,14 +186,14 @@ export default function LandingPage() {
           <SectionHeader title="HOW IT WORKS" />
 
           <div className="mt-16">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
                 { 
                   step: 1, 
                   title: "PARENTS SET THE RULES", 
                   desc: "Set a daily screen time cap and choose which apps are locked until tasks are done.",
                   icon: <Shield className="w-6 h-6 text-white" />,
-                   screenshot: screenshotParentDashboardCompact
+                   screenshot: screenshotScreenTimeRules
                 },
                 { 
                   step: 2, 
@@ -202,8 +204,15 @@ export default function LandingPage() {
                 },
                 { 
                   step: 3, 
+                  title: "PARENT APPROVES TASKS", 
+                  desc: "Review each completed task, adjust the minutes if needed, then approve to award screen time.",
+                  icon: <CheckSquare className="w-6 h-6 text-white" />,
+                   screenshot: screenshotParentApproves
+                },
+                { 
+                  step: 4, 
                   title: "SCREEN TIME IS UNLOCKED", 
-                  desc: "Parents approve, minutes are awarded, and apps unlock. No task, no TikTok.",
+                  desc: "Minutes are awarded and apps unlock. No task, no TikTok.",
                   icon: <ArrowUpRight className="w-6 h-6 text-white" />,
                    screenshot: screenshotParentDashboard
                 }
