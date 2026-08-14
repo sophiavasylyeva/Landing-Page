@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { PhoneMockup } from "@/components/PhoneMockup";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { SectionHeader } from "@/components/SectionHeader";
+import { FocusPassIcon } from "@/components/FocusPassIcon";
 import { Shield, CheckSquare, ArrowUpRight } from "lucide-react";
 
 import brandLogo from "@assets/focuspass-wordmark.png";
@@ -53,6 +54,7 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center gap-2 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
+              <FocusPassIcon className="h-10 w-10 shrink-0" />
               <div className="w-[154px] h-10 overflow-hidden rounded-xl shadow-sm bg-[#1A7B1E]">
                 <img src={brandLogo} alt="FocusPass" className="w-full h-full object-contain" />
               </div>
@@ -310,6 +312,7 @@ export default function LandingPage() {
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div className="col-span-full flex flex-col items-center text-center">
               <div className="flex items-center gap-2 mb-6">
+                <FocusPassIcon className="h-10 w-10 shrink-0" />
                 <div className="w-[154px] h-10 overflow-hidden rounded-xl shadow-sm bg-[#1A7B1E]">
                    <img src={brandLogo} alt="FocusPass" className="w-full h-full object-contain" />
                 </div>
